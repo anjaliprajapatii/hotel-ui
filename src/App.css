@@ -1,0 +1,1231 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Reset and layout */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #fff;
+  color: #222;
+}
+
+.App {
+  width: 100%;
+}
+
+/* ============================= */
+/*   GLOBAL RESPONSIVE LAYOUT    */
+/* ============================= */
+
+.responsive-container {
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0 20px;
+}
+
+/* Small devices (phones ≥576px) */
+@media (min-width: 576px) {
+  .responsive-container {
+    max-width: 540px;
+  }
+
+  .header {
+    padding: 15px 25px;
+    flex-wrap: wrap;
+  }
+
+  .hero {
+    flex-direction: column;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .hotel-images {
+    flex-direction: row;
+    justify-content: normal;
+    flex-wrap: nowrap;
+    padding: 20px;
+  }
+
+  .facilities div.facilities-list {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+/* Medium devices (tablets ≥768px) */
+@media (min-width: 768px) {
+  .responsive-container {
+    max-width: 720px;
+  }
+
+  .hero {
+    flex-direction: row;
+    align-items: center;
+    padding: 40px;
+  }
+
+  .facilities div.facilities-list {
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+
+  .resort-section {
+    flex-direction: row;
+  }
+}
+
+/* Large devices (laptops ≥992px) */
+@media (min-width: 992px) {
+  .responsive-container {
+    max-width: 960px;
+  }
+
+  .header {
+    padding: 20px 50px;
+  }
+
+  .hero-left h1 {
+    font-size: 3rem;
+  }
+
+  .hero-right {
+    margin-top: 0;
+  }
+
+  .resort-section {
+    gap: 60px;
+  }
+}
+
+/* Extra large devices (desktops ≥1200px) */
+@media (min-width: 1200px) {
+  .responsive-container {
+    max-width: 1140px;
+  }
+
+  .facilities {
+    padding: 60px 50px;
+  }
+
+  .resort-section {
+    max-width: 1200px;
+  }
+}
+
+/* Very small devices (phones <576px) */
+@media (max-width: 575px) {
+  .header {
+    flex-direction: column;
+    text-align: center;
+    padding: 15px;
+  }
+
+  nav a {
+    display: inline-block;
+    margin: 8px;
+  }
+
+  .hero {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .hero-left h1 {
+    font-size: 1.8rem;
+  }
+
+  .hotel-images {
+    flex-direction: column;
+  }
+
+  .facilities {
+    padding: 30px 10px;
+  }
+
+  .facility-card {
+    padding: 20px;
+    margin-bottom: 20px;
+  }
+
+  .resort-section {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .explore-button {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background-color: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 700;
+  color: #222;
+}
+
+nav a {
+  margin-left: 25px;
+  color: #333;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+nav a:hover {
+  color: #0056ff;
+}
+
+.signin-btn {
+  margin-left: 25px;
+  padding: 8px 18px;
+  border: 1px solid #ccc;
+  border-radius: 25px;
+  background: none;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.signin-btn:hover {
+  background: #0056ff;
+  color: #fff;
+  border-color: #0056ff;
+}
+
+/* HERO SECTION */
+/* Basic reset */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 30px 50px;
+  background-color: #fff;
+  color: #222;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Left text area */
+.hero-left {
+  flex: 1;
+}
+
+.hero-left h1 {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #111;
+  text-align: left;
+}
+
+.hero-left p {
+  font-size: 16px;
+  color: #666;
+  line-height: 1.6;
+  text-align: left;
+}
+
+
+/* Right side (search box) */
+.hero-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+/* White floating card */
+.search-box {
+  background-color: #fff;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+  padding: 25px 30px;
+  width: 320px;
+}
+
+/* Search rows */
+.search-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+/* Input items (icons + text) */
+.input-item {
+  display: flex;
+  align-items: center;
+  background: #f8f8f8;
+  border-radius: 8px;
+  padding: 10px 12px;
+  flex: 1;
+  margin-right: 10px;
+  color: #333;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.input-item i {
+  color: #777;
+  margin-right: 8px;
+}
+
+.input-item.location {
+  flex: 2;
+}
+
+/* Search button */
+.search-btn {
+  background-color: #0056ff;
+  border: none;
+  color: #fff;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.search-btn:hover {
+  background-color: #0041c8;
+}
+
+/* HeroImage */
+.hotel-images {
+  margin-top: 40px;
+  padding: 30px 50px;
+  display: flex;
+  gap: 18px;
+  flex-wrap: nowrap;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* Main large image container */
+.main-image-container {
+  position: relative;
+  flex: 2.5 1 0;
+  min-width: 400px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 12px 26px rgba(0, 0, 0, 0.15);
+}
+
+/* Main large image style */
+.main-image {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Caption text on main image */
+.image-caption {
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  color: white;
+  font-weight: 700;
+  font-size: 1.3rem;
+  text-shadow: 0 0 8px rgba(0, 0, 0, 0.8);
+}
+
+/* Side images container aligned vertically */
+.side-images {
+  flex: 1 1 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 160px;
+}
+
+/* Each side image style */
+.side-image {
+  width: 100%;
+  height: 242px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.1);
+}
+
+/* Facilities  */
+
+.facilities {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 45px 50px;
+  font-family: 'Arial', sans-serif;
+}
+
+.view-all {
+  background-color: #fff;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.1);
+  border-radius: 6px;
+  padding: 10px 20px;
+  color: #5b87e1;
+
+}
+
+.facilities h3 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #111;
+  text-align: left;
+}
+
+.facilities p.subtitle {
+  margin-top: 0;
+  color: #666;
+  font-size: 0.9rem;
+  max-width: 500px;
+  margin-bottom: 40px;
+  text-align: left;
+}
+
+.facilities div.facilities-list {
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+  flex-wrap: nowrap
+}
+
+.facility-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* center horizontally */
+  text-align: center;
+  /* center text */
+  padding: 30px 50px 80px 50px;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.3s ease;
+}
+
+.facility-card:hover {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.facility-card span {
+  display: inline-block;
+  background-color: #f7c948;
+  /* yellow background */
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-bottom: 12px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  text-align: center;
+  font-size: 22px;
+  color: black;
+  box-shadow: 0 3px 6px rgb(0 0 0 / 0.12);
+
+}
+
+.facility-card p {
+  font-weight: 600;
+  font-size: 1.1rem;
+  margin: 12px 0 8px;
+  color: #222;
+}
+
+
+.facility-card p.description {
+  font-weight: 400;
+  font-size: 0.85rem;
+  color: #666;
+  line-height: 1.4;
+}
+
+/* "View All" link on the top right */
+.facilities h3+.view-all {
+  float: right;
+  font-weight: 600;
+  font-size: 0.9rem;
+  position: relative;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.view-all:hover {
+  text-decoration: underline;
+}
+
+/* Resort  */
+.resort-section {
+  max-width: 1200px;
+  margin: 60px auto;
+  padding: 0 10px;
+  display: flex;
+  gap: 60px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #1E1E1E;
+  justify-content: space-evenly
+}
+
+.resort-images {
+  display: flex;
+  gap: 20px;
+}
+
+.image-large,
+.image-small {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.image-large {
+  flex: 3;
+  max-width: 500px;
+  max-height: 380px;
+}
+
+.image-small {
+  flex: 2;
+  max-width: 280px;
+  max-height: 300px;
+  align-self: flex-end;
+}
+
+.image-large img,
+.image-small img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.image-large img:hover,
+.image-small img:hover {
+  transform: scale(1.05);
+}
+
+.resort-content {
+  flex: 4;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.resort-content h2 {
+  font-weight: 700;
+  font-size: 2 rem;
+  line-height: 1.3;
+  margin-bottom: 18px;
+  color: #1E1E1E;
+  text-align: left;
+}
+
+.resort-description {
+  font-size: 1rem;
+  color: #6f6f6f;
+  max-width: 380px;
+  margin-bottom: 30px;
+  line-height: 1.5;
+  text-align: left;
+}
+
+.resort-stats {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 48px;
+  flex-wrap: wrap;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  min-width: 100px;
+}
+
+.stat-number {
+  font-weight: 700;
+  font-size: 1.4rem;
+  color: #1E1E1E;
+  margin-bottom: 6px;
+}
+
+.stat-label {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #6f6f6f;
+}
+
+.explore-button {
+  background-color: #3373f2;
+  color: #1E1E1E;
+  font-weight: 700;
+  font-size: 1.1rem;
+  padding: 12px 32px;
+  border: none;
+  border-radius: 5px;
+  width: max-content;
+  cursor: pointer;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.explore-button:hover {
+  background-color: #0041c8;
+  box-shadow: 0 8px 25px rgba(217, 168, 0, 0.6);
+}
+
+/* Room code */
+/* Global Reset */
+* {
+  box-sizing: border-box;
+}
+
+body,
+html,
+.container {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #fff;
+  color: #222;
+}
+
+/* Container */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 15px;
+}
+
+/* Logos Container */
+.logos-container {
+  display: flex;
+  justify-content: center;
+  gap: 70px;
+  flex-wrap: wrap;
+  margin-bottom: 50px;
+  margin-top: 30px;
+}
+
+.logo-img {
+  object-fit: contain;
+}
+
+.logo-img:hover {
+  filter: none;
+}
+
+/* Testimonial Section */
+.testimonial-section {
+  display: flex;
+  background-color: #f7c948;
+  /* bright yellow */
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 50px;
+  min-height: 220px;
+  box-shadow: 0 2px 10px rgb(0 0 0 / 0.15);
+}
+
+.testimonial-image img {
+  width: 520px;
+  object-fit: cover;
+  height: 100%;
+  display: block;
+}
+
+.testimonial-text {
+  flex: 1;
+  padding: 40px 40px 40px 30px;
+  color: #4a382f;
+  /* dark brown */
+  font-style: italic;
+  font-size: 1.15rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  line-height: 1.4;
+  position: relative;
+}
+
+.reviewer-info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 25px;
+  align-content: center;
+  align-items: center;
+}
+
+.reviewer-info img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+  text-align: center;
+}
+
+.reviewer-info span {
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+/* Horizontal line styled as in image */
+.testimonial-text hr {
+  border: none;
+  border-top: 1px solid rgba(74, 56, 47, 0.35);
+  width: 50px;
+  margin-top: 25px;
+}
+
+/* Hotels Header */
+.hotels-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 15px;
+  margin-top: 60px;
+  /* Added top margin to space below testimonial, matching image */
+}
+
+.header-text h2 {
+  font-weight: 700;
+  font-size: 1.9rem;
+  margin: 0 0 6px 0;
+}
+
+.header-text p {
+  font-size: 0.9rem;
+  color: #646464;
+  margin: 0;
+  max-width: 450px;
+}
+
+.view-all {
+  font-size: 0.87rem;
+  text-decoration: none;
+  color: #226bfc;
+  font-weight: 600;
+  cursor: pointer;
+  transition: text-decoration 0.3s ease;
+}
+
+.view-all:hover {
+  text-decoration: underline;
+}
+
+/* Star Filters Buttons */
+.star-filters {
+  margin-bottom: 35px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.star-btn {
+  background-color: white;
+  color: #222;
+  border: 0.5px solid #ccc;
+  /* Fixed syntax */
+  border-radius: 5px;
+  padding: 10px 24px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background-color 0.3s, border-color 0.3s;
+  user-select: none;
+  box-shadow: 0 4px 25px rgba(137, 135, 135, 0.1);
+}
+
+.star-btn:hover {
+  background-color: #d9e7f9;
+  border-color: #226bfc;
+  color: #226bfc;
+}
+
+.star-btn.active {
+  background-color: #d9e7f9;
+  border-color: #226bfc;
+  color: #226bfc;
+}
+
+/* Hotels Grid */
+.hotels-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+/* Hotel Card Styling */
+.hotel-card {
+  border-radius: 15px;
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+  background-color: #fff;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+  cursor: pointer;
+}
+
+.hotel-card:hover {
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.15);
+  transform: translateY(-5px);
+}
+
+.hotel-img {
+  width: 100%;
+  height: 300px;
+  display: block;
+  border-bottom: 1.5px solid #eee;
+}
+
+.hotel-content {
+  display: flex;
+  flex-direction: column;
+  padding: 20px 18px;
+  flex-grow: 1;
+}
+
+.hotel-title {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0 0 8px 0;
+  min-height: 44px;
+  /* to maintain consistent card height */
+}
+
+.hotel-description {
+  font-size: 0.85rem;
+  color: #666;
+  margin-bottom: 18px;
+  flex-grow: 1;
+  line-height: 1.4;
+}
+
+.hotel-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hotel-price {
+  color: #226bfc;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.book-btn {
+  background-color: #226bfc;
+  color: #fff;
+  border: none;
+  padding: 8px 20px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.book-btn:hover {
+  background-color: #154cbf;
+}
+
+/* Responsive adjustments */
+
+/* Medium screens (tablet) */
+@media (max-width: 991px) {
+  .testimonial-section {
+    flex-direction: column;
+    min-height: auto;
+  }
+
+  .testimonial-image img {
+    width: 100%;
+    height: 250px;
+    border-radius: 0;
+  }
+
+  .testimonial-text {
+    padding: 30px 25px;
+    border-radius: 0 0 15px 15px;
+    font-size: 1.05rem;
+  }
+
+  .hotels-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .view-all {
+    align-self: flex-start;
+  }
+}
+
+/* Small screens (mobile) */
+@media (max-width: 575px) {
+  .logos-container {
+    gap: 30px;
+    justify-content: center;
+  }
+
+  .star-filters {
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .hotel-title {
+    font-size: 0.95rem;
+  }
+
+  .hotel-description {
+    font-size: 0.8rem;
+  }
+
+  .book-btn {
+    padding: 7px 16px;
+    font-size: 0.85rem;
+  }
+}
+
+/* Container for entire footer */
+.footer-container {
+  padding: 40px 15px 60px;
+  font-family: 'Poppins', sans-serif;
+  color: #222;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Subscribe section flex container */
+.subscribe-section {
+  display: flex;
+  justify-content: space-between;
+  background-color: #e2e2e2;
+  border-radius: 15px;
+  margin-bottom: 50px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/* Text content on left */
+.subscribe-text {
+  max-width: 600px;
+  flex: 1 1 400px;
+}
+
+.subscribe-text h2 {
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.subscribe-text p {
+  font-size: 0.9rem;
+  color: #666;
+  line-height: 1.4;
+}
+
+/* Form for email and button */
+.subscribe-form {
+  display: flex;
+  max-width: 400px;
+  gap: 0px;
+   margin :40px 20px 20px 60px; 
+}
+
+.subscribe-form input[type="email"] {
+   flex: 1;
+  padding: 12px 18px;
+  border-radius: 30px 0 0 30px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.3s ease;
+  min-width: 0;
+}
+
+.subscribe-form input[type="email"]:focus {
+  border-color: #222;
+}
+
+/* Subscribe button */
+.subscribe-form button {
+  background-color: #0b0c2a; /* dark blue/black */
+  color: white;
+  padding: 12px 36px;
+  font-weight: 600;
+  font-size: 1rem;
+  border: none;
+  border-radius: 0 30px 30px 0;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.3s ease;
+  user-select: none;
+}
+.subscribe-form button:hover {
+  background-color: #151734;
+}
+
+/* Image on right */
+.subscribe-image {
+  flex: 1 1 250px;
+  display: flex;
+  justify-content: center;
+}
+
+.subscribe-image img {
+  max-width: 200%;
+  height: auto;
+  border-radius: 12px;
+}
+
+/* Footer links section */
+.footer-links {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+/* Each column in footer */
+.footer-column {
+  flex: 1 1 180px;
+}
+
+/* Logo column special styles */
+.footer-logo-col {
+  max-width: 280px;
+}
+
+.footer-logo {
+  width: 140px;
+  margin-bottom: 15px;
+  user-select: none;
+}
+
+.footer-column p {
+  font-size: 0.85rem;
+  color: #666;
+  line-height: 1.4;
+  margin-bottom: 20px;
+  margin-left: 45px;
+  text-align: left;
+}
+
+/* Social icons container */
+.social-icons {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-left: 45px;
+}
+
+/* Base style for all social icons (circle) */
+.social-icon {
+  display: inline-block;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background-color: #ddd;
+  cursor: pointer;
+  transition: background-color 0.3s ease, filter 0.3s ease;
+  position: relative;
+}
+
+/* Background color for each social platform */
+.social-icon.facebook {
+  background-color: #3b5998; /* Facebook blue */
+}
+
+.social-icon.instagram {
+  background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%);
+}
+
+.social-icon.linkedin {
+  background-color: #0077b5; /* LinkedIn blue */
+}
+
+/* Optional: Add social icons (SVGs) inside the anchors via ::before for visibility */
+/* For demo, insert white SVG icons: */
+
+.social-icon.facebook::before,
+.social-icon.instagram::before,
+.social-icon.linkedin::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 18px;
+  height: 18px;
+  transform: translate(-50%, -50%);
+  background-repeat: no-repeat;
+  background-size: contain;
+
+}
+
+.social-icon.facebook::before {
+  background-image: url('data:image/svg+xml;utf8,<svg fill="white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M22.675 0h-21.35C.59 0 0 .592 0 1.326v21.348c0 .733.59 1.326 1.325 1.326H12v-9.294H9.294v-3.622H12v-2.672c0-2.68 1.628-4.146 4.006-4.146 1.138 0 2.116.084 2.401.12v2.785h-1.645c-1.291 0-1.54.615-1.54 1.516v1.996h3.078l-.402 3.622h-2.676V24h5.254c.732 0 1.324-.593 1.324-1.326V1.326c0-.734-.592-1.326-1.325-1.326z"/></svg>');
+}
+
+.social-icon.instagram::before {
+  background-image: url('data:image/svg+xml;utf8,<svg fill="white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M7.75 2C4.679 2 2 4.679 2 7.75v8.5C2 19.321 4.679 22 7.75 22h8.5c3.071 0 5.75-2.679 5.75-5.75v-8.5C22 4.679 19.321 2 16.25 2h-8.5zm8.438 4.5a1.25 1.25 0 1 1-2.5 0 1.25 1.25 0 0 1 2.5 0zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10z"/></svg>');
+}
+
+.social-icon.linkedin::before {
+  background-image: url('data:image/svg+xml;utf8,<svg fill="white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4.98 3.5C4.98 5.42 3.41 7 1.49 7H1.5C.67 7 0 6.3 0 5.5V1.5C0 .67.68 0 1.5 0h.5C3.41 0 4.98 1.58 4.98 3.5zM.5 23H4.98v-13H.5v13zM8.31 23h4.37V13.09c0-2 .66-3.34 2.3-3.34 1.52 0 2.18 1.14 2.18 3.33V23h4.36v-13h-4.17v1.82h.05c-.58-.98-1.61-1.9-3.3-1.9-2.87 0-5.03 1.88-5.03 5.87V23z"/></svg>');
+}
+
+/* Hover effect for better visual feedback */
+.social-icon:hover {
+  filter: brightness(0.85);
+}
+
+
+/* Footer column headers */
+.footer-column h4 {
+  font-weight: 700;
+  font-size: 1.1rem;
+  margin-bottom: 18px;
+  color: #222;
+}
+
+/* Unordered lists for links */
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-column ul li {
+  margin-bottom: 12px;
+}
+
+.footer-column ul li a {
+  text-decoration: none;
+  color: #666;
+  font-size: 0.9rem;
+  transition: color 0.3s ease;
+}
+
+.footer-column ul li a:hover {
+  color: #0b0c2a;
+  text-decoration: underline;
+}
+
+/* Simple list items for Get the app section */
+.footer-column ul li {
+  font-size: 0.95rem;
+  color: #666;
+  cursor: default;
+}
+
+/* Responsive Styles */
+
+/* Medium screens */
+@media (max-width: 992px) {
+  .subscribe-section {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 25px;
+    gap: 25px;
+  }
+
+  .subscribe-image {
+    justify-content: flex-start;
+    max-width: 300px;
+    margin: 0 auto;
+  }
+
+  .subscribe-text {
+    max-width: 100%;
+  }
+
+  .footer-links {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .footer-column {
+    max-width: 100%;
+  }
+}
+
+/* Small screens */
+@media (max-width: 575px) {
+  .footer-container {
+    padding: 30px 15px 40px;
+  }
+
+  .subscribe-form {
+    flex-direction: column;
+  }
+
+  .subscribe-form button {
+    width: 100%;
+  }
+
+  .footer-links {
+    gap: 20px;
+  }
+
+  .footer-column h4 {
+    font-size: 1rem;
+    margin-bottom: 12px;
+  }
+
+  .footer-column ul li {
+    margin-bottom: 10px;
+  }
+}
