@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/hotel-ui/static/css/main.198d8767.css",
+    "main.js": "/hotel-ui/static/js/main.cc32fabd.js",
+    "static/js/453.8309bbe2.chunk.js": "/hotel-ui/static/js/453.8309bbe2.chunk.js",
+    "index.html": "/hotel-ui/index.html",
+    "main.198d8767.css.map": "/hotel-ui/static/css/main.198d8767.css.map",
+    "main.cc32fabd.js.map": "/hotel-ui/static/js/main.cc32fabd.js.map",
+    "453.8309bbe2.chunk.js.map": "/hotel-ui/static/js/453.8309bbe2.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.198d8767.css",
+    "static/js/main.cc32fabd.js"
+  ]
+}
